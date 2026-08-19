@@ -1,0 +1,13 @@
+.idea/
+*.iml
+target/
+**/target/
+*.class
+*.jar
+*.war
+*.log
+.DS_Store
+node_modules/
+dist/
+dist-ssr/
+*.local
